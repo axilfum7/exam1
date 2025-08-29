@@ -220,4 +220,7 @@ nav ul li a:hover {
     margin-top: 100px;
 }
 
-
+.bag_footer{
+    height: 220px;
+    background-color: #1D1E25;
+}
